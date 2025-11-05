@@ -26,4 +26,9 @@ public class Filme extends Titulo implements Classificavel{
             System.out.println("Filme avaliado com sucesso.");
         }
     }
+
+    @Override
+    public String toString() {
+        return "Filme: "+ this.getNome() + " (" + this.getAnoDeLancamento() + ")";
+    }
 }
